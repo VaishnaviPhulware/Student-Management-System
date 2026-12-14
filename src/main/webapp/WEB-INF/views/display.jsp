@@ -4,6 +4,7 @@
 <html>
 <head><title>All Students</title></head>
 <body>
+<h1>Student Management System project</h1>
     <h2>All Student Details</h2>
     <table border="1" cellpadding="8">
         <tr><th>ID</th><th>Name</th><th>Email</th><th>Course</th><th>Operations</th></tr>
